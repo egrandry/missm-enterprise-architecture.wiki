@@ -11,4 +11,5 @@ In the same directory, you will find the explanation of the case study (i.e. the
 The model is exported in csv files (export from Archi tool). The files can be found in [https://github.com/egrandry/mssi-archimate/tree/main/model-export](https://github.com/egrandry/mssi-archimate/tree/main/model-export)
 
 ## Questions and clarifications
+[Business Collaboration](business_collaboration)
 [Customer journey](customer_journey)
