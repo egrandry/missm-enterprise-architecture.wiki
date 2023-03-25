@@ -12,4 +12,5 @@ The model is exported in csv files (export from Archi tool). The files can be fo
 
 ## Questions and clarifications
 [Business Collaboration](business_collaboration)
+
 [Customer journey](customer_journey)
