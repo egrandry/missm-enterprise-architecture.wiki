@@ -10,6 +10,11 @@ In the same directory, you will find the explanation of the case study (i.e. the
 
 The model is exported in csv files (export from Archi tool). The files can be found in [https://github.com/egrandry/mssi-archimate/tree/main/model-export](https://github.com/egrandry/mssi-archimate/tree/main/model-export)
 
+## Resources
+* [ArchiMate 3.2 specifications](https://pubs.opengroup.org/architecture/archimate32-doc/)
+* [TOGAF 10](https://www.opengroup.org/togaf/10thedition)
+* [Archi model editor](https://www.archimatetool.com/)
+
 ## Modelling concerns
 [Business Collaboration](Business-Collaboration)
 
