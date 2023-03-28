@@ -19,3 +19,5 @@ The model is exported in csv files (export from Archi tool). The files can be fo
 [Business Collaboration](Business-Collaboration)
 
 [Customer journey](Customer-Journey)
+
+[Digital platform/Cloud computing](http://www.opengroup.org/openplatform3.0/op3-snapshot/p6.htm#X_Basic_Architecture_Models_2)
