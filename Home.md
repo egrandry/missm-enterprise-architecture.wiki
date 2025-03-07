@@ -9,7 +9,7 @@ This project contains the artifacts of the Enterprise Architecture course
 ## Resources
 * [ArchiMate 3.2 specifications](https://pubs.opengroup.org/architecture/archimate32-doc/)
 * [TOGAF 10](https://www.opengroup.org/togaf/10thedition)
-* [Archi model editor](https://www.archimatetool.com/)
+* [Archi model editor](https://www.archimatetool.com/) from [Eero Hosiaisluoma](https://www.linkedin.com/in/hosiaisluoma/)
 
 ## Modelling concerns
 [Business Collaboration](Business-Collaboration)
