@@ -16,4 +16,4 @@ This project contains the artifacts of the Enterprise Architecture course
 
 [Customer journey](Customer-Journey)
 
-[Digital platform/Cloud computing](http://www.opengroup.org/openplatform3.0/op3-snapshot/p6.htm#X_Basic_Architecture_Models_2)
+[ArchiMate Cookbook](https://www.hosiaisluoma.fi/blog/archimate/)
